@@ -36,7 +36,7 @@ Key fields: Order ID, Order Date, Region, State, Sales Channel, Category, Sub-Ca
 
 One order can contain several products, so one order can occupy several rows. This matters for counting, and it is covered under Calculated Fields below.
 
-This is a case study dataset. Customer names and addresses in it are fictional.
+This is a supplied dataset. Customer names and addresses in it are fictional.
 
 ## Tools
 
@@ -319,7 +319,7 @@ One combination missed at category level. East Technology took $122,950 against 
 
 **Three years is three years.** The November pattern repeats in all three, which makes it a pattern and not a one-off, but a longer run would carry more weight.
 
-**This is a case study dataset.** The figures behave sensibly and the relationships hold, but it is training data, not a live commercial book.
+**This is a supplied dataset.** The figures behave sensibly and the relationships hold, but it was built for analysis and not drawn from a live commercial book.
 
 ## Files in this repository
 
