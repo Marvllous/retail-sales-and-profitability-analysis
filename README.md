@@ -154,7 +154,7 @@ Read as counts, Technology looks like the returns problem. It is not, and the re
 | Home & Kitchen | 32 | 1,055 | 3.03% |
 | Office Supplies | 26 | 1,527 | 1.70% |
 
-Furniture is returned more often than anything else, one line in fourteen. It just does not sell enough to top the chart.
+Furniture is returned more often per item sold than anything else, one line in fourteen. Technology has more returns in total only because it sells two and a half times as much.
 
 Furniture also has the worst margin of any category at 13.17% and the heaviest discounting at 8.53% of its revenue. The same category sits at the bottom of three separate measures.
 
