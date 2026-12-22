@@ -74,17 +74,17 @@ Put two months side by side:
 | September | $89,408 | $21,739 | 24.31% | 6.18% |
 | November | $126,531 | $20,969 | 16.57% | 13.65% |
 
-November sells 41% more than September and brings home less money.
+November sells 42% more than September and brings home less money.
 
 The gap between the area and the line in the last two months of the chart is the first thing on this dashboard worth stopping on.
 
 ### Category and Subcategory by Profit
 
-Bar height is profit. The label on each bar is profit margin. The four category bands run across the top.
+Each product has two bars. The tall dark bar is revenue. The short light bar in front of it is profit. The label is profit margin. The four category bands run across the top.
 
-The tallest bar in the chart is Accessories at 47.50%. The shortest margins sit in Technology and Furniture: Laptops and Tablets at 7.57%, Chairs at 8.77%, Desks and Tables at 9.08%, Phones at 11.89%, Storage and Shelving at 12.58%.
+The gap between the two bars is what to look at. Laptops and Tablets has the tallest revenue bar in the chart and almost no profit bar under it, at 7.57%. Accessories has the tallest profit bar of all 15 sub-categories, at 47.50%, on less than half the revenue.
 
-Those five weak bars are not small products. They are the biggest sellers in the file.
+The weakest margins sit in Technology and Furniture: Laptops and Tablets at 7.57%, Chairs at 8.77%, Desks and Tables at 9.08%, Phones at 11.89%, Storage and Shelving at 12.58%. Those five are not small products. They are the biggest sellers in the file.
 
 | Sub-category | Revenue | Profit | Margin |
 |---|---|---|---|
@@ -164,7 +164,7 @@ The Year filter splits the dashboard into 2023, 2024 and 2025.
 
 | Year | Revenue | Growth | Profit | Margin | Orders | Average order |
 |---|---|---|---|---|---|---|
-| 2023 | $282,945 | | $63,812 | 22.55% | 569 | $497 |
+| 2023 | $282,945 | n/a | $63,812 | 22.55% | 569 | $497 |
 | 2024 | $327,138 | +15.6% | $73,284 | 22.40% | 672 | $487 |
 | 2025 | $378,155 | +15.6% | $86,114 | 22.77% | 759 | $498 |
 
@@ -223,7 +223,7 @@ Revenue rose 33.6% over three years, by 15.6% in each of them. Margin went 22.55
 
 ### 2. The products that drive revenue are not the products that make money
 
-Laptops and Tablets is the largest sub-category in the file at $171,900 and returns 7.57%. Phones is second at $147,778 and returns 11.89%. Accessories is sixth on revenue at $81,200 and returns 47.50%.
+Laptops and Tablets is the largest sub-category in the file at $171,900 and returns 7.57%. Phones is second at $147,778 and returns 11.89%. Accessories is fourth on revenue at $81,200 and first on profit, returning 47.50%.
 
 Accessories alone produce more profit than Laptops and Phones together.
 
@@ -235,7 +235,7 @@ Accessories alone produce more profit than Laptops and Phones together.
 
 November is the largest month at $126,531, 12.8% of all revenue. Its margin is 16.57%, the lowest of any month, and its average discount is 13.65% against a 6% to 7% norm.
 
-September does $89,408 at a 24.31% margin and returns $21,739. November does 41% more revenue and returns $20,969.
+September does $89,408 at a 24.31% margin and returns $21,739. November does 42% more revenue and returns $20,969.
 
 **What it means.** The holiday period is bought, not earned. Volume arrives on the back of discounting deep enough to cancel out the extra sales.
 
@@ -297,7 +297,7 @@ One combination missed at category level. East Technology took $122,950 against 
 
 **2. Rebuild the November plan around margin, not volume.** Based on finding 3. November is already the biggest month before any discount is applied. Cutting the average November discount from 13.65% to the 8.37% annual average would have brought roughly 5 points of margin back on the single largest month in the year.
 
-**3. Push Accessories, Home Decor and Writing Instruments.** Based on finding 2. All three run above 43% margin and none of them are in the top four by revenue. They are the cheapest profit available and the business is not selling them hard.
+**3. Push Accessories, Home Decor and Writing Instruments.** Based on finding 2. All three run above 43% margin and none of them is in the top three by revenue. They are the cheapest profit available and the business is not selling them hard.
 
 **4. Review Furniture pricing and the Furniture range.** Based on finding 5. Start with Chairs, Desks and Tables, and Storage and Shelving, all under 13% margin. Establish whether the margin problem is price, cost or the 7.17% return rate, because the fix differs in each case.
 
