@@ -44,7 +44,7 @@ Tableau Public. Excel as the data source, two tables related on category. Calcul
 
 ## The Dashboard
 
-One page, six charts, two filters. The filters are Category and Year, so any chart can be cut by product line or by year.
+One page, five charts, six KPI tiles and two filters. The filters are Category and Year, so any chart can be cut by product line or by year.
 
 ### The headline numbers
 
