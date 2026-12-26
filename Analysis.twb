@@ -2893,8 +2893,8 @@
         <devicelayout auto-generated='true' name='Phone'>
           <size maxheight='2100' minheight='2100' sizing-mode='vscroll' />
           <zones>
-            <zone h='100000' id='125' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='98396' id='124' param='vert' type-v2='layout-flow' w='99002' x='499' y='802'>
+            <zone h='100000' id='127' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98396' id='126' param='vert' type-v2='layout-flow' w='99002' x='499' y='802'>
                 <zone fixed-size='75' h='9319' id='107' is-centered='0' is-fixed='true' is-scaled='1' param='C:/Users/User/OneDrive/Documents/Data Analytics Internship/10Analytics/Tableau/CRESTLINE/CRESTLINE LOGO.png' type-v2='bitmap' w='8666' x='1683' y='902'>
                   <zone-style>
                     <format attr='border-color' value='#444444' />
@@ -3037,7 +3037,7 @@
                   </zone-style>
                 </zone>
                 <zone fixed-size='244' h='33169' id='95' is-fixed='true' name='SALES CHANNEL BY PROFIT MARGIN' w='44203' x='1184' y='64927'>
-                  <layout-cache cell-count-w='3' minheight='183' type-h='scalable' type-w='cell' />
+                  <layout-cache minheight='183' type-h='scalable' type-w='cell' />
                   <zone-style>
                     <format attr='border-color' value='#444444' />
                     <format attr='border-style' value='none' />
@@ -3527,7 +3527,7 @@
           <zoom type='entire-view' />
         </viewpoint>
       </viewpoints>
-      <active id='108' />
+      <active id='57' />
       <simple-id uuid='{895C59E0-DA5D-4B3E-AE78-5BA37954B757}' />
     </window>
   </windows>
