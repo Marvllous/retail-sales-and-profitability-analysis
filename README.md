@@ -345,3 +345,12 @@ A total that does not equal the sum of its parts is not a total. It takes ten se
 The second lesson came from the returns chart, and it is the same shape. The tallest bar belonged to Technology, so Technology looked like the problem. It had the tallest bar because it had the most order lines. Checking the rate instead of the count moved the answer to a different category.
 
 Both mistakes came from trusting what the chart showed without asking what it was counting.
+
+
+## Python reproduction and regression
+
+The same analysis rebuilt in pandas, with every published figure checked against the recomputed value. All 14 reproduce.
+
+It also answers a question the dashboard could not. Regressing margin on discount rate across the seven discount bands gives margin = 31.75 - 1.089 x discount, with an R squared of 0.9965 and break even at a 29.2% discount. Margin is given away slightly faster than one for one, which turns a discount ceiling from a judgement call into arithmetic.
+
+See [python/](python/) for the notebook, the script and the charts.
